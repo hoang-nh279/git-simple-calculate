@@ -1,0 +1,30 @@
+<%@ page contentType="text/html;charset=UTF-8" %>
+<html>
+<head>
+    <title>Simple Calculator</title>
+</head>
+<body>
+<h1>Simple Calculator</h1>
+<form action="calculate" method="post">
+    <fieldset>
+        <legend>Calculator</legend>
+
+        <label>First operand:</label>
+        <input type="text" name="firstOperand"><br><br>
+
+        <label>Operator:</label>
+        <select name="operator">
+            <option value="add">Addition</option>
+            <option value="sub">Subtraction</option>
+            <option value="mul">Multiplication</option>
+            <option value="div">Division</option>
+        </select><br><br>
+
+        <label>Second operand:</label>
+        <input type="text" name="secondOperand"><br><br>
+
+        <input type="submit" value="Calculate">
+    </fieldset>
+</form>
+</body>
+</html>
